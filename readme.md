@@ -18,3 +18,13 @@ git log --oneline
 git remote add origin
 git pull origin master
 ```
+
+## Python foundation:
+
+- Primitive Variables
+- Functions
+- Objects
+- Class
+- Class deep dive
+- Operations & Conditions
+- Loops
