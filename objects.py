@@ -33,13 +33,12 @@ car_dict = dict(name="Tayota", year="2026", electric=True)
 
 try:
     print("===== passed here ======")
-    a = car_dict.speed
+    # a = car_dict.speed
     result = car_dict["origin"]
     print("result:", result)
-except KeyError as err:
-    print("No origin state properety found:", err)
-except AttributeError as err:
-    print("Attribute erroe:", err)
+# except (KeyError, AttributeError) as err:
+except Exception as err:
+    print("General error:", err)
 else:  # bexato ishlasa ishga tushadi.
     print("Executed succesfully without errors")
 finally:  # mustaqil eng oxirida ishga tushadigan mantiq
