@@ -68,6 +68,7 @@ try:
 except Exception as err:
     print(" No target state found", err)
 
+# getter & setter
 account_owner = my_account.holder  # --> state
 print("current owner before:", my_account.holder)
 
