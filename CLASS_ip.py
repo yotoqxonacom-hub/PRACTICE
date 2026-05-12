@@ -6,6 +6,7 @@
 
 print("======INHERITANCE======")
 # Parent --> child
+# Parent provides only public and private state and method to children
 
 
 class Animal:  # parent
@@ -13,7 +14,7 @@ class Animal:  # parent
 
     # constructor
     def __init__(self, voice):
-        self.status = "Animal is alive"
+        self._status = "Animal is alive"
         self.voice = voice
 
     # method
@@ -33,6 +34,9 @@ class Dog(Animal):  # child
     def protect(self):
         print("Yes, I can protect you")
 
+    def make_voice(self):
+        print(f"{self.name} says: {self.sound}")
+
 
 class Cat(Animal):  # child
     def __init__(self, name, sound, voice):
@@ -42,6 +46,9 @@ class Cat(Animal):  # child
 
     def introduce(self):
         print(f"{self.name} says: {self.sound}-{self.sound}")
+
+    def make_voice(self):
+        print(f"{self.name} says: {self.sound}")
 
     def play(self):
         print("Yes, I can play with you")
@@ -55,6 +62,9 @@ class Fish(Animal):  # child
 
     def introduce(self):
         print(f"{self.name} says: {self.sound}-{self.sound}")
+
+    def make_voice(self):
+        print(f"{self.name} says: {self.sound}")
 
     def swim(self):
         print("Yes, I can swim")
@@ -79,6 +89,32 @@ print(Animal.description)
 print(Dog.description)
 
 print(dog.voice, cat.voice, fish.voice)
-print("dogstatus:", dog.status)
-print("catstatus:", cat.status)
-print("fishstatus:", fish.status)
+print("dogstatus:", dog._status)
+print("catstatus:", cat._status)
+print("fishstatus:", fish._status)
+
+
+print("======= POLIMORPHISM =======")
+
+
+print("==============")
+dog.make_voice()
+cat.make_voice()
+fish.make_voice()
+
+
+print("==============")
+
+# fish -->Fish --> Animal --> object parent tree object by default parent of all classes in python
+a = isinstance(fish, Fish)
+b = isinstance(fish, Animal)
+c = isinstance(fish, Dog)
+d = isinstance(fish, object)
+result = a and b and not c and d
+print("result:", result)
+
+
+# Fish --> Animal --> object
+data1 = issubclass(Fish, Animal)
+data2 = issubclass(Fish, object)
+print("data:", data1, data2)
