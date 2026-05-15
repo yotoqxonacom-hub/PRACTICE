@@ -27,4 +27,9 @@ git pull origin master
 - Class
 - Class deep dive
 - Operations & Conditions
-- Loopsgit add .
+- Loops
+- tuples
+- list
+- Array
+- comprahension
+- debuggin

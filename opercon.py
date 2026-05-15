@@ -59,7 +59,7 @@ print("person:", person)
 person = "adult" if age > 18 else "minor"
 print("person:", person)
 
-# and, or, not
+# and, or, not: and => True if both conditions are true, or => True if at least one condition is true, not => negates the condition
 
 is_student = True
 is_admin = False
