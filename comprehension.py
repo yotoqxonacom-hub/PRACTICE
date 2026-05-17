@@ -34,3 +34,15 @@ cars = [
 ]
 list_cars = [car[0] for car in cars if car[1] > 81]
 print("list_cars:", list_cars)
+
+print("==== set & dictionary comprehension ====")
+# set comprehension
+numbs = [9, 2, 5, 1, 7, 6, 2, 9, 5]
+set_numbs = {*numbs}
+print("set_numbs:", set_numbs)
+
+dict_people = {person[0]: person[1] for person in people}
+print("dict_people:", dict_people)
+
+dict_people2 = {person[0]: person[1] for person in people if person[1] > 29}
+print("dict_people2:", dict_people2)
