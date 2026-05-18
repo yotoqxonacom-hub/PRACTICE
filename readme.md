@@ -32,4 +32,16 @@ git pull origin master
 - list
 - Array
 - comprahension
-- debuggin
+- package & debuggin
+
+## pip commands
+
+'''
+windows pip | macOs pip3
+
+pip list
+pip install pillow
+pip uninstall pillow
+pip show pillow
+pip freeze > va istalgan file ga osha malumotlarni saqlay olamiz
+'''
